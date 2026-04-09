@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Classificação por Categorias</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Categorias</h1>
+
+    
+    <div class="card">
+        <h2>Cadastrar lançamento</h2>
+
+        <form>
+            <input type="text" placeholder="Descrição">
+
+            <input type="number" placeholder="Valor">
+
+            <select>
+                <option disabled selected>Selecione uma categoria</option>
+                <option>Alimentação</option>
+                <option>Transporte</option>
+                <option>Moradia</option>
+                <option>Saúde</option>
+                <option>Educação</option>
+                <option>Lazer</option>
+                <option>Outros</option>
+
+            </select>
+
+            <button type="submit">Salvar</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Criar Nova Categoria</h2>
+
+        <div class="nova-categoria">
+            <input type="text" placeholder="Nome da nova categoria">
+            <button>Cadastrar</button>
+        </div>
+
+        <p class="info">
+            A nova categoria ficará disponível na seleção de categorias.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
